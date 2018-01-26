@@ -1,6 +1,6 @@
-Some guidelines to follow when creating new nodes
+# Some guidelines to follow when creating new nodes
 
-- [ ] In the local clone of your repo make sure to configure git email to be @zlabstech e-mail and git username to be the name associated with the e-mail. Following commands can be used
+- [ ] In the local clone of your repo make sure to configure git email to be **@zlabstech** e-mail and git username to be the name associated with the e-mail. Following commands can be used
     - [ ] 
 - [ ] In most cases the files for the .html and .js files for the node should be added to Microservices/nodes/core/1.Enterprise/ 
     - [ ] files should be formatted like the following
