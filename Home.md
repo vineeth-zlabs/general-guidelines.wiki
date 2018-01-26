@@ -7,7 +7,7 @@
     * File names should be formatted like the following
         * 173-kickstarter-search.html 
         * 173-kickstarter-search.js
-        * Increment the number in the beginning when adding new files
+        * Increment the number at the beginning when adding new files
     * In the html file for nodes,
         * set the 'icon' for the nodes to be ‘file.png’
         * set ’category’ for nodes to be ‘Enterprise’
