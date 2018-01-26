@@ -17,7 +17,7 @@
 
 * Before checking in the final version of the files to GitHub repo, remove any unnecessary piece of code that is not being used anywhere, any commented out pieces of code, and any unnecessary outputs to console. While debugging it may be necessary to print out values to console to validate your code. But make sure to remove these in the final version. An exception to this would be error messages. It is ok to output error messages to console, especially in callbacks.
 
-* It is ok to look at code from outside resources, but don’t just copy the code as is. Most likely the code style of other sources would not match ours. Make sure to use consistent coding style. This makes code more readable.
+* It is ok to look at code from outside resources for reference, but don’t just copy the code as is. Most likely the code style of other sources would not match ours. Make sure to use consistent coding style. This makes code more readable.
 
 * Add documentation for the nodes in the .html file while you are working on it and document the same in helpsite
 
