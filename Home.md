@@ -23,4 +23,4 @@
 
 * Make sure that your code is working as expected before checking it in to GitHub.
 
-* Only Check in the .html and .js file for the nodes. If the node requires any other dependencies I can add them to the package.json file while reviewing. 
+* Only check in the .html and .js file for the nodes. If the node requires any other dependencies I can add them to the package.json file while reviewing. 
